@@ -1,0 +1,21 @@
+# Cromática — Profesionales de la pintura
+
+Cromática ofrece servicios comerciales y habitacionales de pintura en San Vicente y la zona centro de Misiones.
+
+## Servicios
+
+- Pintura interior para viviendas y comercios.
+- Pintura exterior.
+- Pintura de estructuras y superficies.
+- Trabajos en rejas y portones.
+- Pintura de pisos y techos.
+- Reparación de superficies.
+
+## Consultas
+
+El sitio permite iniciar una consulta por WhatsApp y solicitar un presupuesto sin cargo. El mensaje se prepara para que la persona lo revise y lo envíe desde WhatsApp.
+
+- Sitio: https://tuwebentresdias.github.io/pintor/
+- WhatsApp: https://wa.me/5493757526119
+- Teléfono: +54 9 3757 52-6119
+
